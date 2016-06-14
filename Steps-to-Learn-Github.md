@@ -1,0 +1,61 @@
+1) Make a Github account
+- Request Student discount for free repositories
+  - https://education.github.com/
+  - Click student and individual
+- Request to join the OSU-Geomatics organization
+- Navigate to the foo4thought repository on github and edit the wiki page
+  - Just add your name to the list, and change the "edit message" at the bottom to say "added *yourname*"
+- Navigate to the "issues" tab and create a new issue
+  - tag me (@hokiespurs) in the issue, and add a random picture of figure.
+  - I will be notified of the issue, and will go in and reply to the issue
+  - Once I have replied to the issue, go ahead and "close the issue"
+  - Notice that the issue will now be placed in the "closed" issue section, where you can see all the other issues that have been closed.
+- Download Github for windows onto your computer
+  - You may download Github without contacting engineering support
+- Clone the foo4thought repository onto your machine
+  - Do this in the github for windows GUI by clicking the (+) sign in the upper left, then clicking the "clone" tab
+  - Cloning a repository copies the repository onto your local computer hard drive.  Once it is cloned, all of the files and folders will be visible from the windows explorer.  As you make changes to this folder, they will not be updated on the github cloud until you sync the changes.
+- Navigate to the repository on your machine and open the file named "winners.txt"
+  - Add your name to the list of names in the text file
+  - save the file
+- Open the Github for windows GUI and notice that there is "1 Change" in the foo4thought repository
+  - Add a summary and description
+  - a summary is a short line like, "added Richie to winners"
+  - a description is a more detailed description of what you changed in the file
+- Click "commit to master"
+  - this commits the changes to your local repository, but not to the github repo yet
+- Now click "sync", and the changes will be uploaded to the github cloud repository
+- BUT, what we just did is bad practice, you should not commit directly to the master branch
+- So now, lets make a branch and edit "champions.txt"
+  - First, click the "create a new branch" button in the Github GUI (top left next to "master")
+  - Name the branch "*yourname*"
+  - Now open the "champions.txt" file and add your name
+  - Commit the changes  (be sure to add description of your commit)
+  - Click "publish" to add the branch to the repository
+- Merge the branch into master by clicking "pull request"
+  - note that it is merging into "master" by default, which is what we want in this instance
+  - Add a description to describe the changes you have made
+  - click "send pull request"
+- Click "view on github" to see your pull request
+  - Now, make a comment a tag me, (@hokiespurs)
+  - I will check the changes you've made, and reply telling you to merge the pull request
+-  Click the buttons to merge the pull request, and then click "delete branch"
+  - We want to delete the branch because it's not being used anymore, and it keeps things cleaner
+- Conflict resolution!
+  - make a new branch called *yournameConflicts*
+  - Click "publish" before making any changes, so that the github repository knows about your branch
+  - edit two lines in the file "conflicts.txt" that are not sequential ie. don't do lines 5 and 6
+  - commit the changes to your branch
+  - make an issue on Github and tag me, @hokiespurs, in the issue describing the changes you made
+    - note, this isn't good practice, we're just doing this so that I can manually make a conflict that I make the same changes you do
+  - I will then go in and edit those exact same two lines to be something other than what you did, and I will commit the changes and sync them to the online repository
+  - I will comment back to you when I have done this
+  - Once this is done, using the github gui, attempt to sync your repository to the cloud repository
+  - click "ok" when it tells you there are conflicts
+  - now open the conflicts.txt file and notice the HEAD and origin tags encompassing the conflicted line
+  - delete the HEAD and origin >>> things, and make it look like you want it to look like 
+    - alternatively, you can edit the file in "winmerge", which is a nice gui interface when you have big file
+  - once you have made the change to remove the >>> and HEAD things, click commit to commit the changes
+  - Now sync and perform a pull request to merge your changes
+
+There are a ton of little things that can pop up, that you may have to google.  This walkthrough has only used the GUI, but sometimes it is useful to use the command line.  Traditional programmers will find the command line to be more useful and powerful.
