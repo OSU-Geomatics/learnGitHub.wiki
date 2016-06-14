@@ -1,4 +1,4 @@
-1) Make a Github account
+1. Make a Github account
 - Request Student discount for free repositories
   - https://education.github.com/
   - Click student and individual
@@ -57,5 +57,5 @@
     - alternatively, you can edit the file in "winmerge", which is a nice gui interface when you have big file
   - once you have made the change to remove the >>> and HEAD things, click commit to commit the changes
   - Now sync and perform a pull request to merge your changes
-
+- now that you have finished, use best practice to remove your name from the "losers.txt" text file (branch, commit, sync, pull request)
 There are a ton of little things that can pop up, that you may have to google.  This walkthrough has only used the GUI, but sometimes it is useful to use the command line.  Traditional programmers will find the command line to be more useful and powerful.
