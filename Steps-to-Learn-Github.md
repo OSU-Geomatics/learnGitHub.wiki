@@ -7,6 +7,8 @@
   - Just add your name to the list, and change the "edit message" at the bottom to say "added *yourname*"
 - Navigate to the "issues" tab and create a new issue
   - tag me (@hokiespurs) in the issue, and add a random picture of figure.
+  - add a label to the issue
+  - assign yourself to the issue
   - I will be notified of the issue, and will go in and reply to the issue
   - Once I have replied to the issue, go ahead and "close the issue"
   - Notice that the issue will now be placed in the "closed" issue section, where you can see all the other issues that have been closed.
