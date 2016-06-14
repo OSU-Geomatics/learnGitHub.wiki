@@ -46,7 +46,7 @@
   - Click "publish" before making any changes, so that the github repository knows about your branch
   - edit two lines in the file "conflicts.txt" that are not sequential ie. don't do lines 5 and 6
   - commit the changes to your branch
-  - make an issue on Github and tag me, @hokiespurs, in the issue describing the changes you made
+  - make an issue on Github and tag me, @hokiespurs, in the issue describing the changes you made. also use the pound sign (hashtag) and the number of the first issue that you closed.  Notice how you can reference other issues from your comments.
     - note, this isn't good practice, we're just doing this so that I can manually make a conflict that I make the same changes you do
   - I will then go in and edit those exact same two lines to be something other than what you did, and I will commit the changes and sync them to the online repository
   - I will comment back to you when I have done this
