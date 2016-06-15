@@ -3,6 +3,8 @@
   - https://education.github.com/
   - Click student and individual
 - Request to join the OSU-Geomatics organization
+  - Send me an email, slocumr@oregonstate.edu, and include your username
+  - I will add you to the organization and give you read/write access to the foo4thought repository
 - Navigate to the foo4thought repository on github and edit the wiki page
   - Just add your name to the list, and change the "edit message" at the bottom to say "added *yourname*"
 - Navigate to the "issues" tab and create a new issue
@@ -27,6 +29,7 @@
 - Click "commit to master"
   - this commits the changes to your local repository, but not to the github repo yet
 - Now click "sync", and the changes will be uploaded to the github cloud repository
+  - at this point, your local repository will be in sync with the github repo... it is good practice to sync frequently to stay up to date, and avoid large conflicts
 - BUT, what we just did is bad practice, you should not commit directly to the master branch
 - So now, lets make a branch and edit "champions.txt"
   - First, click the "create a new branch" button in the Github GUI (top left next to "master")
